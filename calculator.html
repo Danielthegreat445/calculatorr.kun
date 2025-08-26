@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: grid;
+            place-content: center;
+            min-height: 100vh;
+        }
+
+        .calculatorbody {
+            padding: 15px;
+            background: var(--clr-dark);
+        }
+
+        :root {
+            --clr-dark: #040404;
+            --clr-white-default: #fff;
+            --clr-background: #e5e5e5;
+            --clr-shadow: #ccc;
+            --clr-bluegradient: #8273e7;
+            --clr-lightdark: #323030;
+            --clr-gold:#ffa500;
+        }
+
+        .input input {
+            width: 100%;
+            height: 90px;
+            border: none;
+            outline: none;
+            background: var(--clr-white-default);
+             box-shadow: 0 2.9px 20px var(--clr-dark);
+             color: var(--clr-dark);
+             text-align: right;
+        }
+
+        .operator,
+        .number,
+        .rotate {
+            padding: 15px;
+            border: none;
+            border-radius: 50%;
+            color: var(--clr-white-default);
+            background: var(--clr-lightdark);
+            font-size: 1.2rem;
+        }
+        .operatorr{
+            background: var(--clr-gold);
+            border: none;
+            border-radius: 50%;
+            padding: 15px;
+        }
+        .operato{
+            border: none;
+            border-radius: 50%;
+            padding: 15px;
+            background: var(--clr-shadow);
+        }
+        
+
+        .calculatorcontainer {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 15px 0;
+        }
+
+        .h2 {
+            text-align: center;
+        }
+
+        .item-0 {
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+        #h2color{
+            color: var(--clr-white-default);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="calculatorbody">
+            <h2 id="h2color">Calculator</h2>
+            <div class="input">
+                <input type="text" readonly id="input">
+                <p id="view" style="text-align: right;"></p>
+            </div>
+            <div class="calculatorcontainer">
+                <button class="operato">AC</button>
+                <button class="operato">+/-</button>
+                <button class="operato">%</button>
+                <button class="operatorr">&divide;</button>
+                <button class="number">7</button>
+                <button class="number">8</button>
+                <button class="number">9</button>
+                <button class="operatorr">&times;</button>
+                <button class="number">4</button>
+                <button class="number">5</button>
+                <button class="number">6</button>
+                <button class="operatorr">&minus;</button>
+                <button class="number">1</button>
+                <button class="number">2</button>
+                <button class="number">3</button>
+                <button class="operatorr">&plus;</button>
+                <button class="rotate">-</button>
+                <button class="number">0</button>
+                <button class="number">.</button>
+                <button class="operatorr">=</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const cal = document.querySelectorAll ('.calculatorcontainer button');
+let inputBox = document.getElementById('input');
+console.log(cal);
+
+//loop thru the btns
+cal.forEach((btn) => { 
+    btn.addEventListener("click", () => {
+        let buttonsContent = btn.textContent;
+       if (buttonsContent === "AC") {
+        clearData()
+       }else if (buttonsContent === "=") {
+        Evaluate()
+       } else if (buttonsContent === "+/-"){
+        clearOne()
+       }
+       else{
+        appendValue(buttonsContent)
+       }
+    })
+})
+
+//fctn to clear data in input
+const clearData = () => {
+    inputBox.value = ""
+};
+
+//append value to input -to show contents on input
+const appendValue = (buttonsContent) => {
+    // let inputValue = inputBox.value;
+    inputBox.value += buttonsContent;
+};
+// run calculations
+const Evaluate = () => {
+    let inputValue = inputBox.value;
+   inputValue = inputValue.replace(/%/g, '100');
+    try {
+        inputBox.value = eval(inputValue);
+    } catch (e) {
+        inputBox.value = "invalid expression";
+        inputBox.style.color = "red";
+        setTimeout(() => {
+            inputBox.value = "";
+            inputBox.style.color = "black"
+        }, 5000)
+    }  
+};
+//clear from left
+const clearOne = () => {
+    let inputData = inputBox.value;
+    inputData.value = inputData.slice(0, -1)
+}
+</script>
+</html>

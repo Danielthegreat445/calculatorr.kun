@@ -1,0 +1,65 @@
+/* global style attr */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --clr-white-main:#fff;
+    --clr-lightgreen:rgb(20,90,20)
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 60px;
+    position: relative;
+    left: 0;
+    right: 0;
+    top: 0;
+    background: transparent;
+    color: white;
+    z-index: 100;
+}
+.navlinks ul{
+    display: flex;
+    list-style-type: square;
+    list-style-type: none;
+}
+.navlinks ul li{
+    padding: 0 20px;
+}
+#home{
+    background: linear-gradient(rgba(20, 20, 29, 0.4), rgba(1, 1, 7, 0.9)), url(/week2/images/p4-removebg-preview.png) no-repeat center/cover;
+    height: 90vh;
+    position: relative;
+    top: -50px;
+}
+.homecontents{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.occupation h2{
+    font-size: 3rem;
+    color: white;
+}
+.btns button{
+    padding: 13px 65px;
+    background: transparent;
+    border: 2px solid var(--clr-white-main);
+    border-radius: 30px;
+    color: var(--clr-white-main);
+    cursor: pointer;
+    transition: transform 0.9s ease, background-color 0.9s ease;
+    margin: 0 15px;
+}
+.btns{
+    margin: 15px 0;
+}
+.btns button:hover{
+    transform: translate(-10px);
+    background: var(--clr-lightgreen);
+    color: var(--clr-white-main);
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/week2/week3/portfolio.css">
+    <!-- google fonts ad -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="parent">
+        <div class="menu">
+            <!-- logo -->
+             <div class="logo">
+                <h2>OFFICIAL</h2>
+            </div>
+            <!-- NAVLINKS -->
+             <div class="navlinks">
+                <ul>
+                    <li><i class="fa-solid fa-house"></i>Home</li>
+                    <li><i class="fa-solid fa-user"></i> About</li>
+                    <li><i class="fa-solid fa-file-pen"></i> Services</li>
+                    <li><i class="fa-solid fa-folder"></i> Resume</li>
+                    <li><i class="fa-solid fa-briefcase"></i> Portfolio</li>
+                    <li><i class="fa-solid fa-camera-retro"></i> Blog</li>
+                    <li><i class="fa-solid fa-camera-retro"></i> Contact</li>
+                </ul>
+             </div>
+        </div>
+        <!-- home container -->
+         <section id="home">
+            <div class="homecontents">
+                <div class="occupation">
+                    <h2>i am a developer/designer</h2>
+            </div>
+            <div class="btns">
+                <button>view work</button> <button>hire me</button>
+             </div>
+
+            </div>
+
+         </section>
+    </div>
+    <script src="https://kit.fontawesome.com/0b0d6fe3bf.js" crossorigin="anonymous"></script>
+</body>
+<script>
+    const toggleButton = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggleButton.addEventListener('click', () => {
+        navLinks.classList.toggle('show');
+    });
+</script>
+</html>

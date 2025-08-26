@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // watch.js — pure JS (creates all HTML & CSS dynamically)
+
+// ---------- styles ----------
+const style = document.createElement('style');
+style.textContent = `
+  :root{
+    --card-bg: #ffffff;
+    --card-shadow: 0 12px 28px rgba(0,0,0,.25);
+    --text-main: #111;
+    --text-muted: #60636b;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: #fff;
+  }
+  body {
+    background:
+      linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.75)),
+      url('https://images.unsplash.com/photo-1578086628616-c5b9d44e370a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YSUyMGNsb2NrfGVufDB8fDB8fHww') center/cover no-repeat fixed;
+    display: grid;
+    place-items: center;
+  }
+
+  .watch {
+    text-align: center;
+    display: grid;
+    gap: 18px;
+  }
+  .title {
+    letter-spacing: .08em;
+    font-weight: 800;
+    font-size: clamp(16px, 2.2vw, 28px);
+  }
+
+  .row {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(10px, 2vw, 24px);
+  }
+
+  .card {
+    background: var(--card-bg);
+    color: var(--text-main);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    width: clamp(80px, 12vw, 120px);
+    padding: 16px 10px 12px;
+  }
+  .value {
+    font-weight: 800;
+    font-size: clamp(36px, 6vw, 44px);
+    line-height: 1;
+  }
+  .label {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .ampm {
+    font-weight: 800;
+    margin-left: 8px;
+    font-size: clamp(18px, 2.5vw, 24px);
+    text-shadow: 0 2px 8px rgba(0,0,0,.35);
+  }
+`;
+document.head.appendChild(style);
+
+// ---------- structure ----------
+const root = document.createElement('div');
+root.className = 'watch';
+
+const title = document.createElement('div');
+title.className = 'title';
+title.textContent = 'MY DIGITAL WATCH';
+
+const row = document.createElement('div');
+row.className = 'row';
+
+//  make a time card
+function makeCard(labelText) {
+  const card = document.createElement('div');
+  card.className = 'card';
+
+  const value = document.createElement('div');
+  value.className = 'value';
+  value.textContent = '--';
+
+  const label = document.createElement('span');
+  label.className = 'label';
+  label.textContent = labelText;
+
+  card.appendChild(value);
+  card.appendChild(label);
+  return { card, value };
+}
+
+const hoursCard = makeCard('Hours');
+const minutesCard = makeCard('Minutes');
+const secondsCard = makeCard('Seconds');
+
+row.appendChild(hoursCard.card);
+row.appendChild(minutesCard.card);
+row.appendChild(secondsCard.card);
+
+// AM/PM element
+const ampm = document.createElement('span');
+ampm.className = 'ampm';
+ampm.textContent = '—';
+
+// assemble
+root.appendChild(title);
+
+const wrap = document.createElement('div');
+wrap.style.display = 'flex';
+wrap.style.alignItems = 'center';
+wrap.style.justifyContent = 'center';
+wrap.appendChild(row);
+wrap.appendChild(ampm);
+
+root.appendChild(wrap);
+document.body.appendChild(root);
+
+// ---------- logic ----------
+function pad(n) { return String(n).padStart(2, '0'); }
+
+function update() {
+  const now = new Date();
+
+  let h = now.getHours();
+  const m = now.getMinutes();
+  const s = now.getSeconds();
+
+  const am = h < 12;
+  const hour12 = h % 12 || 12;
+
+  hoursCard.value.textContent = hour12;
+  minutesCard.value.textContent = pad(m);
+  secondsCard.value.textContent = pad(s);
+  ampm.textContent = am ? 'AM' : 'PM';
+}
+
+//  tick every second (aligned to the next second)
+update();
+setInterval(update, 1000);
+    </script>
+</body>
+</html>

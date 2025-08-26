@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript variable</h2>
+</body>
+
+<script>
+    //  store a username using var method
+    var myName = "Daniel";
+    console.log(myName)
+    // store a number using let
+    let myNumber = 39;
+    console.log(myNumber)
+    // store an address using const
+    const address = "plot 75";
+    console.log(address)
+
+    var me = 45;
+    console.log(me)
+    let bear = 60;
+    console.log(bear)
+    const place = 1;
+    console.log(place);
+
+    let firstNum = 40;
+    let secondNum = 70;
+    let thirdNum = 90;
+    let fourthNum = 99;
+    console.log(firstNum + secondNum + thirdNum + fourthNum)
+
+    // first step- create a var to hold the data -location
+    let acceptedLocation = "Canada";
+    //  step- write a logic to greet them based on their location
+    let usersQuestion = prompt("where are you from?", acceptedLocation);
+    if (usersQuestion !== acceptedLocation){
+        alert("please your country is not welcomed")
+    }else{
+        alert("welcome you are from canada")
+    }
+</script>
+</html>

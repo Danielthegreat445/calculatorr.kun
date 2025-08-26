@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background: #faf9f9;
+            padding: 10px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            /* justify content */
+            gap: 15px;
+            padding: 20px 0;
+        }
+
+        .cards>div {
+            text-align: center;
+            background: #fff;
+            border-radius: 5px;
+        }
+        .cards>div i{
+            font-size:20px;
+            background: white;
+            padding: 20px;
+            border-radius: 50%;
+        }
+        /* media query for mobile */
+        @media screen and (min-width:0) and (max-width:700px) {
+            .cards{
+                grid-template-columns: auto;
+            }
+            .cards>div{
+                background: black;
+                color: white;
+            }
+            .cards div{
+                color: white;
+            }
+        }
+        /* media query for ipads */
+        @media screen and (min-width:700px) and (max-width:1020px){
+            .cards{
+                grid-template-columns: auto auto;
+            }
+            .cards>div{
+                background: yellow;
+                color: white;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- parent -->
+    <div class="container">
+        <section class="cards">
+            <div>
+                <!-- fa icon -->
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Voluptas quia cumque quaerat
+                    amet vero reiciendis excepturi temporibus. Recusandae
+                    vel molestiae modi aliquid, rem aspernatur doloribus </p>
+            </div>
+            <div>
+                <!-- fa icon -->
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Voluptas quia cumque quaerat
+                    amet vero reiciendis excepturi temporibus. Recusandae
+                    vel molestiae modi aliquid, rem aspernatur doloribus </p>
+            </div>
+            <div>
+                <!-- fa icon -->
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Voluptas quia cumque quaerat
+                    amet vero reiciendis excepturi temporibus. Recusandae
+                    vel molestiae modi aliquid, rem aspernatur doloribus </p>
+            </div>
+            <div>
+                <!-- fa icon -->
+                <i class="fa-solid fa-desktop"></i>
+                <h2>Web Design</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Voluptas quia cumque quaerat
+                    amet vero reiciendis excepturi temporibus. Recusandae
+                    vel molestiae modi aliquid, rem aspernatur doloribus
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+    <script src="https://kit.fontawesome.com/0b0d6fe3bf.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

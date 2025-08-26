@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .navContainer {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .ul ul {
+            list-style-type: none;
+            display: flex;
+            color: rgb(99, 86, 86);
+            font-size: large;
+            font-weight: bold;
+
+        }
+        .ul ul li:hover{
+            transform: .8s;
+            border-bottom: 3px solid #4dcff0;
+            cursor: pointer;
+        }
+
+        .ul ul li {
+            padding: 20px;
+        }
+
+        .class1 {
+            padding: 20px;
+            color: #239bb9;
+        }
+
+        .images {
+            background: url(/week2/week3/images/debbie-keller-KEmisJUdz2U-unsplash.jpg) no-repeat center/cover;
+            height: 50vh;
+            display: grid;
+            place-content: center;
+            min-height: 50vh;
+        }
+        .menu{
+                        padding: 20px;
+        display: none;
+        }
+
+        #button {
+
+            background: #217e96;
+            /* width: 89px; */
+            border: none;
+            padding: 15px 40px;
+            color: aliceblue;
+        }
+
+        .text {
+            /* height: 20px; */
+            color:  #239bb9;
+            width:250px ;
+            padding:15px;
+            border: none;
+        }
+       ::placeholder{
+         color:  #10b1da;;
+       }
+       .img2{
+        color: aliceblue;
+       }
+         @media screen and (min-width: 0) and (max-width: 700px) {
+            .ul ul li{
+                grid-template-columns:  auto auto;
+            }
+            .ul{
+            display: none;
+
+        }
+        .menu{
+            display: block;
+        }
+        }
+        
+        .drops{
+            position: relative;
+        }
+            
+            
+        
+        
+        </style>
+</head>
+
+<body>
+    <div class="parents">
+        <div class="navContainer">
+            <div class="class1">
+                <h2><i class="fa-solid fa-film"> Catalog-Z</i></h2>
+            </div>
+            <div class="menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="ul">
+                
+                   <ul>
+                        <li>Photo</li>
+                        <li>videos</li>
+                        <li>About</li>
+                        <li>Contact</li>
+                    </ul>
+                    </i>
+               
+                
+
+            </div>
+
+        </div>
+        <div class="images">
+            <div class="img2">
+                <input type="text" placeholder="search" class="text";><button id="button"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="https://kit.fontawesome.com/0243fbc027.js" crossorigin="anonymous"></script>
+
+</html>

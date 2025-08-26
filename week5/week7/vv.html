@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Scope variable</h2>\
+
+    <script>
+        // //global variables
+        // let username = 'Daniel';
+        // let userAddress = 'plot50';
+
+        // console.log(username, userAddress);
+
+        // //local variables
+        // const readData = () => {
+        //     let userEmail = "james@gmail.com";
+        //     let userObject = {
+        //         name : 'james',
+        //         hobbies : ['Reading','Coding','Cooking']
+        //     }
+        // };
+
+        // console.log(userEmail);
+        // console.log(userObject);
+
+        //asynchronous
+        let newUser = 'official';
+        let intro = {
+            name: 'james parker',
+            occupation: 'engineer',
+        };
+        setTimeout(() => {
+            console.log(`${intro.name} and i am an ${intro.occupation}`)
+        }, 5000)
+        let newAge = 25;
+        console.log(newUser);
+        console.log(newAge);
+
+        const checkName = ()=> {
+            let checkNet = navigator.online;
+            if (!checkNet){
+                alert('user is offline')
+            }else{
+                alert('user is online')
+            }
+        };
+        // document.addEventListener("DOMContentLoaded", checkName); //callback fn
+
+        // document.getElementById("header").addEventListener("click",() => {
+        //     alert("hello i am a header")
+        // })
+
+        //promises
+        const addedPromise = () => {
+            const checkPromise = new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve('payment is successful');
+                    reject('there was an error processing your payment')
+                }, 300)
+            })
+            .then((resolve) => {
+                console.log(resolve)
+            }).catch((reject) => [
+                console.log(reject)
+            ])
+        }
+        
+    </script>
+</body>
+</html>

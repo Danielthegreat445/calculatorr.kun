@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* ChidiEbube */
+            .navContainer {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .ul ul {
+            list-style-type: none;
+            display: flex;
+            color: rgb(99, 86, 86);
+            font-size: large;
+            font-weight: bold;
+
+        }
+        .ul ul li:hover{
+            transform: .8s;
+            border-bottom: 3px solid #4dcff0;
+            cursor: pointer;
+        }
+
+        .ul ul li {
+            padding: 20px;
+        }
+
+        .class1 {
+            padding: 20px;
+            color: #239bb9;
+        }
+              .imagesMain {
+            background: url(/week2/week3/images/debbie-keller-KEmisJUdz2U-unsplash.jpg) no-repeat center/cover;
+            height: 50vh;
+            display: grid;
+            place-content: center;
+            min-height: 50vh;
+        }
+        .menu{
+                        padding: 20px;
+        display: none;
+        }
+
+        #button {
+
+            background: #217e96;
+            /* width: 89px; */
+            border: none;
+            padding: 15px 40px;
+            color: aliceblue;
+        }
+
+        .text {
+            /* height: 20px; */
+            color:  #239bb9;
+            width:250px ;
+            padding:15px;
+            border: none;
+        }
+       ::placeholder{
+         color:  #10b1da;;
+       }
+       .img2{
+        color: aliceblue;
+       }
+         @media screen and (min-width: 0) and (max-width: 700px) {
+            .ul ul li{
+                grid-template-columns:  auto auto;
+            }
+            .ul{
+            display: none;
+
+        }
+        .menu{
+            display: block;
+        }
+        }
+        
+        .drops{
+            position: relative;
+        }
+        /* Joseph */
+
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+        }
+
+        .buttons h2 button {
+            padding: 10px 15px;
+            border: none;
+            background: #009999;
+            color: white;
+
+        }
+
+        .btn {
+            justify-content: space-between;
+            display: flex;
+        }
+
+        .btn div {
+            padding: 10px;
+        }
+
+        .btn div button {
+            padding: 20px;
+            border: none;
+        }
+        footer{
+            background: #f5f2f2;
+        }
+        #main{
+            display: flex;
+            justify-content: flex-end;
+               padding: 0 80px;
+               position: relative;
+               top: -90px;
+        }
+        #main div ul li {
+            list-style-type: none;
+        }
+        .footer-container {
+            justify-content: space-between;
+            display: flex;
+            background: #f5f2f2;
+            padding: 80px;
+        }
+
+        .h2 {
+            background: #009999;
+        }
+
+        .footer-section ul li {
+            list-style-type: none;
+        }
+
+        .footer-section3 {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-section3 div {
+            padding: 10px;
+        }
+
+        .footer-section3 div button {
+            padding: 20px;
+            background: white;
+            border: none;
+        }
+        /* media for mobile */
+        @media screen and (min-width:0) and (max-width:700px){
+         .footer-container{
+            display: block;
+            text-align: center;
+         }
+          #main{
+            display: block;
+            text-align: center;
+         }
+         .buttons{
+            display: block;
+            text-align: center;
+         }
+         .footer-section h3{
+            padding: 10px;
+         }
+         .footer-section3{
+            padding: 10px;
+         }
+        }
+        /* media for ipad */
+        @media screen and (min-width:700px) and (max-width:1020px){
+            .footer-container{
+            display: block;
+            text-align: center;
+         }
+          #main{
+            display: block;
+            text-align: center;
+         }
+         .buttons{
+            display: block;
+            text-align: center;
+         }
+         .footer-section h3{
+            padding: 10px;
+         }
+         .footer-section3{
+            padding: 10px;
+         }
+        }
+        .latest{
+            display: flex;
+            justify-content: space-between;
+            color: rgb(12, 184, 184);
+           padding-bottom: 50px;
+           padding-top: 50px;
+        }
+        .latest h2 button{
+            padding: 5px;
+            width: 40px;
+             color: rgb(12, 184, 184);
+        }
+        .container{
+            padding: 50px;
+        }
+        
+        .images{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        
+        }
+        @media screen and (min-width:0) and (max-width:700px){
+            .images{
+                grid-template-columns: auto;
+            }
+            .latest{
+                display: block;
+            }
+        }
+          @media screen and (min-width:700px) and (max-width:1030px){
+            .images{
+                grid-template-columns: auto auto;
+            }.latest{
+                display: block;
+            }
+
+        }
+
+    .images div img {
+        width: 100%;
+        height: 80%;
+       
+
+
+    }
+        .contents{
+            display: flex;
+            padding: 10px 0 ;
+            justify-content: space-between;
+            color: rgb(156, 151, 151);
+        }
+        
+    </style>
+</head>
+
+<body>
+     <!-- Parent container-->
+        <div class="parents">
+        <div class="navContainer">
+            <div class="class1">
+                <h2><i class="fa-solid fa-film"> Catalog-Z</i></h2>
+            </div>
+            <div class="menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="ul">
+                
+                   <ul>
+                        <li>Photo</li>
+                        <li>videos</li>
+                        <li>About</li>
+                        <li>Contact</li>
+                    </ul>
+                    </i>
+               
+                
+
+            </div>
+
+        </div>
+        <div class="imagesMain">
+            <div class="img2">
+                <input type="text" placeholder="search" class="text";><button id="button"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+    </div>
+     <div class="container">
+        <div class="latest">
+            <h2>Latest Photos</h2>
+            <h2>Page <button>1</button> of 200</h2>
+        </div>
+        <div class="images">
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1661962599199-250f9f62eec9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDl8Q0R3dXdYSkFiRXd8fGVufDB8fHx8fA%3D%3D" >
+                <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1752380337760-aa62cbe74b15?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDMzfENEd3V3WEpBYkV3fHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1753109910060-ba1fa8fbd094?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDN8NnNNVmpUTFNrZVF8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1748807810387-9715ccbb10d5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDh8NnNNVmpUTFNrZVF8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1751831106604-d848ef0e007d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDExfDZzTVZqVExTa2VRfHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1753150972975-0524f7f24888?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDE2fDZzTVZqVExTa2VRfHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1753619572638-35700a68b6b1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8eEh4WVRNSExnT2N8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1753622118605-7047650948f1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDh8eEh4WVRNSExnT2N8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1753622118655-136a65245d89?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDl8eEh4WVRNSExnT2N8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1753264408936-755cdcaf9809?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDV8dG93SlpGc2twR2d8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1753096159954-3e73bc4544c0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDE3fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1686167993442-ee5eaab0394f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDJ8TThqVmJMYlRSd3N8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1747602999567-1ccb75f1f384?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDI5fE04alZiTGJUUndzfHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1684506397791-ae0f73b01d9b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM4fE04alZiTGJUUndzfHxlbnwwfHx8fHw%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1750939042768-e1a087ab1230?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDF8cVBZc0R6dkpPWWN8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+            <div>
+                <img src="https://plus.unsplash.com/premium_photo-1752590711670-19eca5f44b22?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDR8cVBZc0R6dkpPWWN8fGVufDB8fHx8fA%3D%3D">
+            <div class="contents">
+                    <p>29 July 2025</p>
+                    <p>23,500 views</p>
+                </div>
+            </div>
+        </div>
+    <!-- div for buttons -->
+    <div class="buttons">
+        <h2><button style="background: #009999;">Previous</button></h2>
+        <div class="btn">
+            <div><button style="background: #009999;">1</button></div>
+            <div><button>2</button></div>
+            <div><button>3</button></div>
+            <div><button>4</button></div>
+        </div>
+        <h2><button style="background: #009999;">Next Page</button></h2>
+    </div>
+    <!-- div for footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 style="color: #009999;">About Catalog-Z</h3>
+                <br>
+
+                <P>
+                    Catalog-Z is free Bootstrap 5 Alpha 2 HTML Template for video
+                    <br> and photo websites. you can freely use this templatemo layout
+                    <br> for a front-end integration with any kind of cms website.
+                </P>
+            </div>
+            <div class="footer-section">
+                <h3 style="color: #009999;">
+                    <solid>OUR LINKS</solid>
+                </h3>
+                <br>
+                <ul>
+                    <li>Advertise</li>
+                    <li>Support</li>
+                    <li>Our Company</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="footer-section3">
+                <div><button><i class="fa-brands fa-facebook"></i></button></div>
+                <div> <button><i class="fa-brands fa-twitter"></i></button></div>
+                <div><button><i class="fa-brands fa-instagram"></i></button></div>
+                <div><button><i class="fa-brands fa-whatsapp"></i></button></div> <br>
+                 
+            </div>
+        </div>
+           <section id="main">
+                    <div>
+                        <ul>
+                            <li>Terms Of Use</li>
+                            <li>Privacy Policy</li>
+                        </ul>
+                    </div>
+                </section>
+    </footer>
+    <script src="https://kit.fontawesome.com/0b0d6fe3bf.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

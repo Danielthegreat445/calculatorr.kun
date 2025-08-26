@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="parent">
+        <div class="clock-container">
+            <div class="class-items">
+                <h2 id="hours">00</h2>
+                <h2 id="minutes">00</h2>
+                <h2 id="seconds">00</h2>
+            </div>
+        </div>
+    </div>
+    <script>
+        //store all HTML in js
+        let hourDiv = document.getElementById("hours");
+        let minutesDiv = document.getElementById("minutes");
+        let secondsDiv = document.getElementById("seconds");
+
+        const updateTime = () => {
+            let currentTime = new Date();
+            let currentHour = currentTime.getHours();
+            let currentMinute = currentTime.getMinutes();
+            let currentSeconds = currentTime.getSeconds();
+
+            hourDiv.textContent = currentHour;
+            minutesDiv.textContent = currentMinute;
+            secondsDiv.textContent = currentSeconds;
+            setTimeout(() => {
+                updateTime() 
+            }, 1000)
+        };
+        updateTime()
+    </script>
+</body>
+</html>

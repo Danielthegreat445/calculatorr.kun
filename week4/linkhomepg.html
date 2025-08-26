@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkedIn</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f4f2ee;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 24px;
+  color: #0a66c2;
+}
+
+.navbar input {
+  flex: 1;
+  margin: 0 20px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.navbar nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #555;
+  position: relative;
+}
+
+.notif {
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 10px;
+  margin-left: 5px;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.left-panel,
+.right-panel {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.profile-card {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.profile-pic {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+}
+
+.stats p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 5px 0;
+  border-top: 1px solid #eee;
+}
+
+.premium {
+  width: 100%;
+  background: #f8c77e;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.links li {
+  list-style: none;
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+.feed .post-box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.post-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.actions button {
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: none;
+  background: #eef3f8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.post-header {
+  margin-bottom: 10px;
+}
+
+.post-image {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.right-panel .games,
+.right-panel .feed-suggestions {
+  margin-bottom: 20px;
+}
+
+.right-panel ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+.chatbox {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: #0a66c2;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.chatbox .chat-pic {
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  margin-right: 8px;
+}
+  </style>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="logo">in</div>
+    <input type="text" placeholder="Search">
+    <nav>
+      <a><i class="fa-solid fa-house"></i>Home</a>
+      <a><i class="fa-solid fa-globe"></i>My Network</a>
+      <a><i class="fa-solid fa-truck"></i>Jobs</a>
+      <a><i class="fa-solid fa-message"></i>Messaging <span class="notif">2</span></a>
+      <a><i class="fa-solid fa-comment"></i>Notifications <span class="notif">10</span></a>
+      <a><i class="fa-solid fa-circle-user"></i>Me</a>
+    </nav>
+  </header>
+
+  <!-- Main Grid Layout -->
+  <main class="main-grid">
+    <!-- Left Sidebar -->
+    <aside class="left-panel">
+      <div class="profile-card">
+        <img src="/week1/images/20240302_101945 (1).jpg" class="profile-pic">
+        <h3>Daniel Chiebuka ✔</h3>
+        <p>Frontend Engineer (React.js) | Instructor</p>
+        <small>Owerri, Imo State</small>
+        <p><strong>KunoctDigi</strong></p>
+      </div>
+      <div class="stats">
+        <p>Profile viewers <span>100</span></p>
+        <p>Post impressions <span>100</span></p>
+      </div>
+      <button class="premium">Try Premium for NGN0</button>
+      <ul class="links">
+        <li>Saved items</li>
+        <li>Groups</li>
+        <li>Newsletters</li>
+        <li>Events</li>
+      </ul>
+    </aside>
+
+    <!-- Feed -->
+    <section class="feed">
+      <div class="post-box">
+        <input type="text" placeholder="Start a post">
+        <div class="actions">
+          <button><i class="fa-solid fa-video"></i> Video</button>
+          <button><i class="fa-solid fa-camera"></i> Photo</button>
+          <button><i class="fa-solid fa-file-pen"></i> Write article</button>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-header">
+          <strong>Daniel Chiebuka - Fabulous Designer</strong>
+          <p>4h · Product Designer</p>
+        </div>
+        <p><strong>Two years ago, I designed my first product. Today, I’m coding it too!</strong></p>
+        <p>I’m Daniel Chiebuka, and for over two years, I’ve been a product...</p>
+        <img src="/week2/week3/images/linkedin-removebg-preview.png" alt="Code screenshot" class="post-image">
+      </div>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="right-panel">
+      <div class="games">
+        <h4>Today's puzzle games</h4>
+        <ul>
+          <li>Zip #134 - 11 connections played</li>
+          <li>Tango #295 - 5 connections played</li>
+          <li>Queens #455 - 4 connections played</li>
+        </ul>
+      </div>
+      <div class="feed-suggestions">
+        <h4>Add to your feed</h4>
+        <p>Bill Gates — <button>+ Follow</button></p>
+        <p>OpenAI — <button>+ Follow</button></p>
+        <p>Seun Okinbaloye — <button>+ Follow</button></p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Chat -->
+  <div class="chatbox">
+    <img src="/week2/week3/images/linkedin-removebg-preview.png" class="chat-pic">
+    <span>Messaging</span>
+    <span class="notif">2</span>
+  </div>
+      <script src="https://kit.fontawesome.com/0b0d6fe3bf.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
